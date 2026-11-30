@@ -1,3 +1,4 @@
+clear; clc; close all;
 %Measured data
 
 t_meas = MeasuredSignals.t;

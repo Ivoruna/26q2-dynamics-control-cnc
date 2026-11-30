@@ -1,0 +1,6 @@
+.gitignore 
+
+*.asv
+*.slxc
+.slproj/
+slprj/
